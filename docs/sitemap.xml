@@ -1,82 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/miniforge</loc>
+    <loc>http://pre.render/miniforge</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/jupyterlab</loc>
+    <loc>http://pre.render/jupyterlab</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebook</loc>
+    <loc>http://pre.render/notebook</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/euclid</loc>
+    <loc>http://pre.render/euclid</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/kodingbasics</loc>
+    <loc>http://pre.render/kodingbasics</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/hanoi</loc>
+    <loc>http://pre.render/hanoi</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/pygame1</loc>
+    <loc>http://pre.render/pygame1</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/pygame2</loc>
+    <loc>http://pre.render/pygame2</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/pygame3</loc>
+    <loc>http://pre.render/pygame3</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/bouncingballs</loc>
+    <loc>http://pre.render/bouncingballs</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/pygame4</loc>
+    <loc>http://pre.render/pygame4</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/wsl-install</loc>
+    <loc>http://pre.render/wsl-install</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/linux-basics</loc>
+    <loc>http://pre.render/linux-basics</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/wsl-files-and-gui</loc>
+    <loc>http://pre.render/wsl-files-and-gui</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/ubx-setup</loc>
+    <loc>http://pre.render/ubx-setup</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/ubx-exercises</loc>
+    <loc>http://pre.render/ubx-exercises</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/bluecfd-install</loc>
+    <loc>http://pre.render/bluecfd-install</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/cavity</loc>
+    <loc>http://pre.render/cavity</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/cavity-settings</loc>
+    <loc>http://pre.render/cavity-settings</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/cavity-validation</loc>
+    <loc>http://pre.render/cavity-validation</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blockmesh-boundary</loc>
+    <loc>http://pre.render/blockmesh-boundary</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/external-flow-2d</loc>
+    <loc>http://pre.render/external-flow-2d</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/domain-size</loc>
+    <loc>http://pre.render/domain-size</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/external-flow-3d</loc>
+    <loc>http://pre.render/external-flow-3d</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/external-flow-3d-custom</loc>
+    <loc>http://pre.render/external-flow-3d-custom</loc>
   </url>
 </urlset>
