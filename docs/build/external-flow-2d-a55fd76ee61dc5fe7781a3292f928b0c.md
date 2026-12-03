@@ -52,7 +52,7 @@ blockMeshを実行したら、まずメッシュの形と境界patchをParaView�
 
 ## 解析の実行
 
-前章「blockMeshと境界条件」で`channel`から作成した`square-cylinder` caseを、新しい形状用にコピーする。`square-cylinder`は配布caseではなく、前章で作成した作業用caseである。`square-cylinder`があるディレクトリで、元のcaseを残したまま別名のcaseを作る。ここでは新しいcase名を`custom-shape`とする。
+前章の[blockMeshと境界条件](blockmesh-boundary.md)で`channel`から作成した`square-cylinder` caseを、新しい形状用にコピーする。`square-cylinder`は配布caseではなく、前章で作成した作業用caseである。`square-cylinder`があるディレクトリで、元のcaseを残したまま別名のcaseを作る。ここでは新しいcase名を`custom-shape`とする。
 
 ```sh
 cp -r square-cylinder custom-shape
@@ -91,7 +91,7 @@ postProcess -func vorticity
 paraFoam
 ```
 
-角柱のケース構築は[前章の手順](blockmesh-boundary.md)を参考にする。
+角柱のケース構築は、前章の[blockMeshと境界条件](blockmesh-boundary.md)で説明した手順を参考にする。
 
 ## 課題
 

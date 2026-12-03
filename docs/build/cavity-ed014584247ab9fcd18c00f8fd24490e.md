@@ -124,7 +124,7 @@ touch cavity.foam
 
 ## 次に読む章
 
-次章では、`physicalProperties`、`blockMeshDict`、`controlDict`を編集し、粘性係数、Reynolds数、メッシュ、時間刻みを変更する。
+次の[「cavityの計算条件を変更する」](cavity-settings.md)では、`physicalProperties`、`blockMeshDict`、`controlDict`を編集し、粘性係数、Reynolds数、メッシュ、時間刻みを変更する。
 
 ## ライセンス
 

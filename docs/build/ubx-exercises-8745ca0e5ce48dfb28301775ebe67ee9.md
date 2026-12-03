@@ -35,7 +35,7 @@ ubx --status
 
 教員側でも正解状況をWeb画面から確認できるため、専用の確認コードをKU-LMSへ提出する必要はない。
 
-この環境確認はWSL / Python / UBXで課題に取り組めることを確認するもので、WSLgやGUIの動作は確認しない。GUIは[別ページの動作確認](wsl-files-and-gui.md)で任意に確認できる。
+この環境確認はWSL / Python / UBXで課題に取り組めることを確認するもので、WSLgやGUIの動作は確認しない。GUIは[Windowsとのファイル連携とWSLg](wsl-files-and-gui.md)で任意に確認できる。
 
 ## 続けて練習する
 
