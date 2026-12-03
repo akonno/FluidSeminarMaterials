@@ -76,7 +76,7 @@ pwd
 
 ## 背景：UnixとLinux
 
-LinuxはUnixそのものではないが、Unix系（Unix-like）のOSである。ここで学ぶコマンドラインの基本は、macOSなど他のUnix系環境にも共通する部分が多いが、コマンドや動作がすべて同じとは限らない。詳しい背景は、[WSL導入ページの参考資料](wsl-install.md)を参照できる。
+LinuxはUnixそのものではないが、Unix系（Unix-like）のOSである。ここで学ぶコマンドラインの基本は、macOSなど他のUnix系環境にも共通する部分が多いが、コマンドや動作がすべて同じとは限らない。詳しい背景は、[WSLの導入とUbuntuの起動](wsl-install.md)にある参考資料も参照できる。
 
 ## 次に読むページ
 

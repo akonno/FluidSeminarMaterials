@@ -52,8 +52,15 @@
 
 ## pygame-ce教材と自由制作の関係
 
-この自由制作課題では、`pygame1.md`から`pygame3.md`で扱った描画、入力、アニメーション、運動、衝突の考え方や、
-`bouncingballs.md`で紹介する物理シミュレーションを
+これまでのpygame-ce教材では、次の内容を扱ってきた。
+
+* [pygame-ceの導入と最初のプログラム](pygame1.md)
+* [pygame-ceの描画・入力・アニメーションの基本](pygame2.md)
+* [pygame-ceの運動・衝突・ゲーム応用](pygame3.md)
+
+また、発展資料の[発展：bouncingballs.pyで物理シミュレーションを作る](bouncingballs.md)では、物理シミュレーションの構成を紹介している。
+
+この自由制作課題では、これらの教材で扱ったプログラムや考え方を
 **自由制作のためのプロトタイプ**と位置づけ，
 それをもとに考えたり，発展させたり，振り返ったりすることを
 基本的に想定している。
@@ -122,7 +129,7 @@ PyGame-CE で「どの程度の動きや振る舞いが作れるのか」を
 知りたい場合は、
 bouncingballsの例を参考にしてもよい。
 
-[参考資料：bouncingballs.py](./bouncingballs)
+[発展：bouncingballs.pyで物理シミュレーションを作る](bouncingballs.md)
 
 これは、自由制作の一つの例にすぎない。
 同じものを作る必要も、

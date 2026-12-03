@@ -145,7 +145,7 @@ deltaT          0.005;
 3. 物性、時間刻み、終了時刻を流れの条件に合わせる。
 4. `blockMesh`と`foamRun`を実行し、結果をParaViewで確認する。
 
-patchとblockの定義は、次章のチャネルとblockMeshの説明につながる。
+patchとblockの定義は、次に扱う[blockMeshと境界条件](blockmesh-boundary.md)につながる。
 
 ## Ghia benchmarkとの比較
 
