@@ -47,7 +47,7 @@ project:
       continue: true
 
 site:
-  # Pin the version paired with Jupyter Book 2.1.7 / MyST CLI 1.11.0.
-  template: "https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip"
+  # Pin the validated theme release for Jupyter Book 2.2.0 / MyST CLI 1.14.0.
+  template: "https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%402.1.1/book-theme.zip"
   options:
     style: ./custom.css

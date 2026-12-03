@@ -18,11 +18,11 @@ jobs:
     steps:
       # 1. リポジトリをチェックアウト
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
 
       # 2. Python環境のセットアップ（Miniforge でなくてもGitHub Actions上はOK）
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.14'
 
@@ -30,13 +30,13 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -U pip
-          pip install "jupyter-book==2.1.7"
+          pip install "jupyter-book==2.2.0"
 
       # 4. Bookをクリーンアップ
       - name: Clean up Jupyter Book
         working-directory: textbook
         env:
-          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          BASE_URL: /${{ github.event.repository.name }}
         run: |
           jupyter-book clean --yes
 
@@ -44,7 +44,7 @@ jobs:
       - name: Build Jupyter Book
         working-directory: textbook
         env:
-          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          BASE_URL: /${{ github.event.repository.name }}
         run: |
           jupyter-book build --html
 

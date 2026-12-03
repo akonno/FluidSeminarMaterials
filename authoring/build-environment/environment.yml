@@ -3,6 +3,6 @@ channels:
   - conda-forge
 dependencies:
   - python=3.13
-  - jupyter-book=2.1.7
+  - jupyter-book=2.2.0
   - pandoc
   - watchdog

@@ -1,0 +1,39 @@
+name: Validate textbook build
+
+on:
+  pull_request:
+    paths:
+      - "textbook/**"
+      - "authoring/build-environment/environment.yml"
+      - ".github/workflows/**"
+      - "README.md"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.14"
+
+      - name: Install Jupyter Book
+        run: python -m pip install "jupyter-book==2.2.0"
+
+      - name: Clean textbook build
+        working-directory: textbook
+        env:
+          BASE_URL: /${{ github.event.repository.name }}
+        run: jupyter-book clean --yes
+
+      - name: Build textbook
+        working-directory: textbook
+        env:
+          BASE_URL: /${{ github.event.repository.name }}
+        run: jupyter-book build --html
