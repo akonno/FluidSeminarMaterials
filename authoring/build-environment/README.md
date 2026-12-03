@@ -60,18 +60,34 @@ its existing Python 3.14 runner. It uses the same pinned theme as local builds
 and sets BASE_URL to /FluidSeminarMaterials. The separate pull-request
 validation workflow builds without writing to docs/ or publishing the site.
 
-## Updating Jupyter Book or the theme
+## Annual update policy
 
-The pinned versions are a reproducibility measure, not a policy of staying on
-these versions indefinitely. Periodically check stable Jupyter Book, bundled
-MyST CLI, and theme releases. Test candidates in an isolated environment; do
-not independently replace the MyST CLI bundled with Jupyter Book. Before
-adopting a candidate, build the complete textbook and regression-check internal
-links, page URLs, equations, images, code blocks, and download links. For a
-theme major-version update, also inspect appearance, mobile layout, and
-navigation. After verification, update the environment definition, the
-versioned theme URL in textbook/myst.yml, and the GitHub Actions version
-together. Keep the student Python environment separate.
+At the start of each academic year, preferably before classes begin, review the
+latest stable releases of Jupyter Book, its bundled MyST CLI, the book theme,
+and related build dependencies. Try suitable updates and choose a compatible,
+tested combination. Do not update packages just to increase the update
+frequency: this is a university teaching repository, so stability, reproducible
+builds, and lower maintenance effort during the academic year take priority.
+
+Test candidates in an isolated environment, then use the pull-request CI and
+appropriate regression checks before deciding which versions to adopt for that
+academic year. Do not independently replace the MyST CLI bundled with Jupyter
+Book. Check the complete textbook build, internal links and page URLs,
+equations, images, code blocks, and download links. For a major theme update,
+also inspect appearance, mobile layout, and navigation. Once adopted, pin the
+selected versions explicitly and keep using them during the academic year.
+
+Update during the year only when a security issue, build failure, external
+service change, or similar need requires it. Reconsider updates before the
+next academic year. Dependabot, Renovate, and other automated dependency-update
+tools are not used at present.
+
+For academic year 2026, the adopted versions are Jupyter Book 2.2.0, its
+bundled MyST CLI 1.14.0, myst-to-react 2.1.1, actions/checkout v7.0.1, and
+actions/setup-python v7.1.0. The next planned review is before classes begin
+in academic year 2027. Update the environment definition, the versioned theme
+URL in textbook/myst.yml, and GitHub Actions consistently after verification.
+Keep the student Python environment separate.
 
 ## Local environment rollback snapshots
 
