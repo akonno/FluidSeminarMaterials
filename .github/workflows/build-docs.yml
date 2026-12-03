@@ -30,13 +30,13 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -U pip
-          pip install "jupyter-book==2.1.7"
+          pip install "jupyter-book==2.2.0"
 
       # 4. Bookをクリーンアップ
       - name: Clean up Jupyter Book
         working-directory: textbook
         env:
-          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          BASE_URL: /${{ github.event.repository.name }}
         run: |
           jupyter-book clean --yes
 
@@ -44,7 +44,7 @@ jobs:
       - name: Build Jupyter Book
         working-directory: textbook
         env:
-          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          BASE_URL: /${{ github.event.repository.name }}
         run: |
           jupyter-book build --html
 
